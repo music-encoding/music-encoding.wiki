@@ -76,6 +76,10 @@ Host institution for the Music Encoding Initiative.
 
 [The FAST (Fusing Audio and Semantic Technologies)](http://www.semanticaudio.ac.uk) project (Oxford e-Research Centre)
 
+### The University of Glasgow
+
+[Bass Cultures in Scottish Fiddle Music](http://hms.scot/fiddle/)
+
 ## United States
 
 ### University of Virginia
