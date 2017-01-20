@@ -66,7 +66,7 @@ Host institution for the Music Encoding Initiative.
 
 ### The University of Oxford
 
-The FAST (Fusing Audio and Semantic Technologies) project (Oxford e-Research Centre)
+[The FAST (Fusing Audio and Semantic Technologies)](http://www.semanticaudio.ac.uk) project (Oxford e-Research Centre)
 
 ## United States
 
