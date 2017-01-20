@@ -78,7 +78,7 @@ Host institution for the Music Encoding Initiative.
 
 ### The University of Glasgow
 
-[Bass Cultures in Scottish Fiddle Music](http://hms.scot/fiddle/)
+[Bass Culture in Scottish musical traditions](http://hms.scot/fiddle/)
 
 ## United States
 
