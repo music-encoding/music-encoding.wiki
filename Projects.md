@@ -46,6 +46,8 @@ Host institution for the Music Encoding Initiative.
 
 [The Edirom Project](http://edirom.de)
 
+[Freischütz Digitale](http://www.freischuetz-digital.de)
+
 [Detmolder Hoftheater](http://hoftheater-detmold.de)
 
 ### Universität Würzburg, Institut für Musikforschung
