@@ -56,6 +56,10 @@ Host institution for the Music Encoding Initiative.
 
 [A Cosmopolitan Composer in Pre-Revolutionary Europe – Giuseppe Sarti](https://www.udk-berlin.de/universitaet/fakultaet-musik/institute/institut-fuer-musikwissenschaft-musiktheorie-komposition-und-musikuebertragung/musikwissenschaft/forschung/abgeschlossene-forschungsprojekte/a-cosmopolitan-composer-in-pre-revolutionary-europe-giuseppe-sarti/)
 
+### Bach Archiv, Leipzig
+
+[Bach Digitale](https://www.bach-digital.de/content/index.xed)
+
 ## Switzerland
 
 ### RISM Switzerland
