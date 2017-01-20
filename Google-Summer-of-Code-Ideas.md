@@ -1,11 +1,11 @@
 2017 Google Summer of Code ideas
 
-# MuseScore
+# [MuseScore](https://musescore.org)
 
 - Develop MEI Export for MuseScore (primary goal)
 - Develop MEI Import for MuseScore
 
-# Music21
+# [music21](http://web.mit.edu/music21/)
 
 - Develop MEI Export for music21
 - Enhance existing support for MEI Import for music21
