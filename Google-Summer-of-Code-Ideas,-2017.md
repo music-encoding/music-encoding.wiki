@@ -1,0 +1,1 @@
+Ideas for the Google Summer of Code Project
