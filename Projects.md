@@ -64,6 +64,8 @@ Host institution for the Music Encoding Initiative.
 
 ## United Kingdom
 
+### [Tido Music](http://tido-music.com)
+
 ### The University of Oxford
 
 [The FAST (Fusing Audio and Semantic Technologies)](http://www.semanticaudio.ac.uk) project (Oxford e-Research Centre)
