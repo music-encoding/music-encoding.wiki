@@ -6,18 +6,20 @@
 
 Proof of concept: https://github.com/ahankinson/musescore/tree/export-mei. 
 
-- Develop MEI Import for MuseScore
+- Develop MEI Import for MuseScore (stretch goal)
 
-# [music21](http://web.mit.edu/music21/)
+# Other efforts
+
+## [music21](http://web.mit.edu/music21/)
 
 - Develop MEI Export for music21
 - Enhance existing support for MEI Import for music21
 
-# Format & Compatibility
+## Format & Compatibility
 
 - Register MEI MIME Type
 
-# Development Tooling
+## Development Tooling
 
 - Fix up unit testing framework (integrate Tido work)
 - Write unit tests for core schema
