@@ -3,6 +3,9 @@
 # [MuseScore](https://musescore.org)
 
 - Develop MEI Export for MuseScore (primary goal)
+
+Proof of concept: https://github.com/ahankinson/musescore/tree/export-mei. 
+
 - Develop MEI Import for MuseScore
 
 # [music21](http://web.mit.edu/music21/)
