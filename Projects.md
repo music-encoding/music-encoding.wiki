@@ -66,6 +66,8 @@ Host institution for the Music Encoding Initiative.
 
 [OPERA - Spektrum des europäischen Musiktheaters in Einzeleditionen](http://www.opera.adwmainz.de/informationen.html)
 
+[Bernd Alois Zimmermann-Gesamtausgabe](http://www.adwmainz.de/projekte/bernd-alois-zimmermann-gesamtausgabe-historisch-kritische-ausgabe-seiner-werke-schriften-und-briefe/information.html)
+
 ## Switzerland
 
 ### RISM Switzerland
