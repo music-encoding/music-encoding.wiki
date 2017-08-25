@@ -62,6 +62,10 @@ Host institution for the Music Encoding Initiative.
 
 [Bach Digitale](https://www.bach-digital.de/content/index.xed)
 
+### Johann Wolfgang Goethe-Universität Frankfurt, Frankfurt (Main)
+
+[OPERA - Spektrum des europäischen Musiktheaters in Einzeleditionen](http://www.opera.adwmainz.de/informationen.html)
+
 ## Switzerland
 
 ### RISM Switzerland
