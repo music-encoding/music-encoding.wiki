@@ -13,13 +13,13 @@ We aim to take notes of these meetings and publish them on this Wiki. We also pl
 
 The schedule for these developer workshops is the _last Friday of every odd month_, at 1pm UTC. Calls are scheduled for:
 
--November 29, 1pm UTC-
-January 31, 1pm UTC
-March 27, 1pm UTC
-May 26-29: during MEC Boston
-July 31, 1pm UTC
-September 25, 1pm UTC
-November 27, 1pm UTC
+* -November 29, 1pm UTC-
+* January 31, 1pm UTC
+* March 27, 1pm UTC
+* May 26-29: during MEC Boston
+* July 31, 1pm UTC
+* September 25, 1pm UTC
+* November 27, 1pm UTC
 
 ### MEI ODD Friday Protocols
 * [[2019-11-29 ODD Friday]]
