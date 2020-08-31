@@ -18,8 +18,8 @@ The schedule for these developer workshops is the _last Friday of every odd mont
 * ~~March 27, 1pm UTC~~
 * ~~May 25: during MEC Boston~~
 * ~~June 25, 1pm UTC ODD Thursday~~
-* July 31, 1pm UTC ODD Friday
-* August 27, 1pm UTC ODD Thursday
+* ~~July 31, 1pm UTC ODD Friday~~
+* ~~August 27, 1pm UTC ODD Thursday~~
 * September 25, 1pm UTC ODD Friday
 * October 29, 1pm UTC ODD Thursday
 * November 27, 1pm UTC ODD Friday
