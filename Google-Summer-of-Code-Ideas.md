@@ -1,4 +1,4 @@
-2017 Google Summer of Code ideas
+2021 Google Summer of Code ideas
 
 # [MuseScore](https://musescore.org)
 
