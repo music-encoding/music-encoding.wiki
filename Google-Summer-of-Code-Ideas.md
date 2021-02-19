@@ -15,7 +15,7 @@ The first step will be to look at the current state of the MuseScore code and pr
 
 *Difficulty:* Medium to hard, depending on your familiarity with the respective technologies.
 
-### Mentors (all have different expertise, and can help you out): 
+*Mentors (all have different expertise, and can help you out):*
 
 [Fabian Moss](https://github.com/fabianmoss), [Johannes Hentschel](https://github.com/johentsch), [Andrew Hankinson](https://github.com/ahankinson), [Laurent Pugin](https://github.com/lpugin); 
 
