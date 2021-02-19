@@ -33,19 +33,22 @@ Following the example of the [Text Encoding Initiative](https://tei-c.org) we wo
 
 *Mentors*: [Andrew Hankinson](https://github.com/ahankinson) (Can also put you in touch with colleagues who have gone through this process previously).
 
-# Other Ideas and Stretch Goals
+## Automated Schema Testing
 
-## [music21](http://web.mit.edu/music21/)
+The MEI Schema would benefit from having automated unit tests for testing changes to the schema, and ensure that there are no unintended changes. Several datasets of small unit tests exist for other MEI-related tools (The Sibelius plugin; Verovio). The task would be to develop the GitHub Actions CI infrastructure, integrate these unit tests into the commit workflow, and ensure changes to the schema can identify areas where the tests will break.
 
-- Develop MEI Export for music21
-- Enhance existing support for MEI Import for music21
+*Difficulty*: Medium
 
-## Formats & Compatibility
+*Requirements*: XML validation and schema development; Understanding of CI workflows; Good communication skills
 
-- Register MEI MIME Type
+*Mentors*: [Andrew Hankinson](https://github.com/ahankinson), [Laurent Pugin](https://github.com/lpugin)
 
-## Development Tooling
+## Improvements and updates to the music21 MEI support
 
-- Fix up unit testing framework (integrate Tido work)
-- Write unit tests for core schema
-- Develop online validator service
+[music21](http://web.mit.edu/music21/) is one of the most valuable tools available for computational musicology. Initial work on the music21 toolkit to support MEI was done a few years ago, but it is now in need of maintenance and updates. The project is to look at the existing state of the code, and suggest any updates or improvements to MEI support in music21. 
+
+*Difficulty*: Easy to Medium
+
+*Requirements*: Python; MEI; understanding common computational musicology tasks; Good communication skills
+
+*Mentors*: [Andrew Hankinson](https://github.com/ahankinson); We can put you in touch with the main music21 developers as well. 
