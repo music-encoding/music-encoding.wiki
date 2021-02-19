@@ -18,9 +18,21 @@ The first step will be to look at the current state of the MuseScore code and pr
 
 ### Mentors (all have different expertise, and can help you out): 
 
-*From MEI*: [Fabian Moss](https://github.com/fabianmoss), [Johannes Hentschel](https://github.com/johentsch), [Andrew Hankinson](https://github.com/ahankinson), [Laurent Pugin](https://github.com/lpugin); 
+[Fabian Moss](https://github.com/fabianmoss), [Johannes Hentschel](https://github.com/johentsch), [Andrew Hankinson](https://github.com/ahankinson), [Laurent Pugin](https://github.com/lpugin); 
 
-*From MuseScore*: [Peter Jonas](https://github.com/shoogle), [Marc Sabatella](https://github.com/MarcSabatella), [Martin Keary](https://github.com/tantacrul).
+In addition, we can put you in touch the development team from MuseScore, who have been supportive of our application.
+
+## Register an MEI Mimetype
+
+The [IANA Media Types](https://en.wikipedia.org/wiki/Media_type) (aka "MIME types") are a registry of common file formats, with the function of allowing computer communication to identify the nature of the data inside of a file that is sent through a communication channel. In particular, MIME types are essential for identifying and negotiating responses in a Linked Data context, such that clients and servers can ensure that each are sending and receiving data that they both can understand.
+
+Following the example of the [Text Encoding Initiative](https://tei-c.org) we would like to register a MIME type for the MEI: `application/mei+xml`. We can use the [TEI application](https://tools.ietf.org/html/rfc6129) as a template. The student will become familiar with writing (and having their writing technically reviewed) in an industry-standard process.
+
+*Difficulty*: Easy
+
+*Requirements*: Solid technical writing; patience with the review process; ability to plan work and to see it through to completion
+
+*Mentors*: [Andrew Hankinson](https://github.com/ahankinson) (Can also put you in touch with colleagues who have gone through this process previously).
 
 # Other Ideas and Stretch Goals
 
