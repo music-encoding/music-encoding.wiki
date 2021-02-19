@@ -1,8 +1,7 @@
 2021 Google Summer of Code ideas
 
-# [MuseScore](https://musescore.org)
 
-## MEI Support for MuseScore
+## MEI Support for [MuseScore](https://musescore.org)
 
 A proof of concept was done earlier: https://github.com/ahankinson/musescore/tree/export-mei. 
 
