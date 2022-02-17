@@ -24,7 +24,7 @@ The schedule for these developer workshops is the _last Friday of every odd mont
 * April 28, [3pm UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20220428T150000&p1=1440) ODD Thursday
 * March 25, [3pm UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20220325T150000&p1=1440) ODD Friday
 * February 24, [3pm UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20220224T150000&p1=1440) ODD Thursday
-* January 28, [3pm UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20220128T150000&p1=1440) ODD Friday~~
+* ~~January 28, [3pm UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20220128T150000&p1=1440) ODD Friday~~
 
 
 **2021**
