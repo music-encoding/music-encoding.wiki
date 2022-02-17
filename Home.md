@@ -11,20 +11,20 @@ If a proposal doesn't match these two criteria, it will be postponed by two mont
 
 We aim to organize, schedule, and document these meetings with the helpf of a GitHub dashboard: https://github.com/orgs/music-encoding/projects/2. We also plan to send out timely reminders in advance of these meetings. The intention is to increase both comprehensibility and transparency of the MEI development workflow, and make it more accessible and inviting to newcomers.
 
-The schedule for these developer workshops is the _last Friday of every odd month_, at 3pm UTC and _last Thursday of every even month_, at 3pm UTC. Calls are scheduled for:
+The schedule for these developer workshops is the _last Friday of every odd month_, at 2pm UTC and _last Thursday of every even month_, at 2pm UTC. Calls are scheduled for:
 
 **2022**
-* November 25, [3pm UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20221125T150000&p1=1440) ODD Friday
-* October 27, [3pm UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20221027T150000&p1=1440) ODD Thursday
-* September 30, [3pm UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20220930T150000&p1=1440) ODD Friday
+* November 25, [2pm UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20221125T140000&p1=1440) ODD Friday
+* October 27, [2pm UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20221027T140000&p1=1440) ODD Thursday
+* September 30, [2pm UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20220930T140000&p1=1440) ODD Friday
 * August: Summer break
-* July 29 [3pm UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20220729T150000&p1=1440), ODD Friday
-* June 24, [3pm UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20220624T150000&p1=1440) ODD Thursday
+* July 29 [2pm UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20220729T140000&p1=1440), ODD Friday
+* June 24, [2pm UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20220624T140000&p1=1440) ODD Thursday
 * May (to be announced: during MEC, 19-22 May), ODD Friday
-* April 28, [3pm UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20220428T150000&p1=1440) ODD Thursday
-* March 25, [3pm UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20220325T150000&p1=1440) ODD Friday
-* February 24, [3pm UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20220224T150000&p1=1440) ODD Thursday
-* ~~January 28, [3pm UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20220128T150000&p1=1440) ODD Friday~~
+* April 28, [2pm UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20220428T140000&p1=1440) ODD Thursday
+* March 25, [2pm UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20220325T140000&p1=1440) ODD Friday
+* February 24, [2pm UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20220224T140000&p1=1440) ODD Thursday
+* ~~January 28, [2pm UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20220128T140000&p1=1440) ODD Friday~~
 
 
 **2021**
