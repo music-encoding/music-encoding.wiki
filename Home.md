@@ -1,8 +1,8 @@
 # The MEI Wiki
 
-## MEI ODD Fridays and ODD Thursdays
+## MEI ODD meetings
 
-MEI ODD Fridays and ODD Thursdays are a bi-monthly conference call with anyone interested in the development of MEI. During these calls, we discuss open pull requests with additions to and revisions of both the MEI Schema and Guidelines. There are two requirements for accepting changes:
+MEI ODD Fridays and ODD Thursdays are a bi-monthly video conference call with anyone interested in the development of MEI. During these calls, we discuss open pull requests with additions to and revisions of both the MEI Schema and Guidelines. There are two requirements for accepting changes:
 
 * There have to be matching proposals for both the Schema and the Guidelines (i.e., changes without proper documentation won't get accepted, but may collect feedback),
 * there needs to be wide acceptance for these changes at the meetings and in the corresponding PRs.
@@ -11,16 +11,16 @@ If a proposal doesn't match these two criteria, it will be postponed by two mont
 
 We aim to take notes of these meetings and publish them on this Wiki. We also plan to send out timely reminders in advance of these meetings. The intention is to increase both comprehensibility and transparency of the MEI development workflow, and make it more accessible and inviting to newcomers.
 
-The schedule for these developer workshops is the _last Friday of every odd month_, at 1pm UTC and _last Thursday of every even month_, at 1pm UTC. Calls are scheduled for:
+The schedule for these developer workshops is the _last Friday of every odd month_, at 3pm UTC and _last Thursday of every even month_, at 3pm UTC. Calls are scheduled for:
 
 **2021**
-* ~~November 26, [3pm UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20211126T150000&p1=1440) ODD Friday
-* ~~October 28, [2pm UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20211028T140000&p1=1440) ODD Thursday
-* ~~September 24, [1pm UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20210924T130000&p1=1440) ODD Friday
-* ~~July (to be announced: during MEC, 19-22 July), ODD Friday
-* ~~June 24, [1pm UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20210624T130000&p1=1440) ODD Thursday
-* ~~May 28, [1pm UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20210528T130000&p1=1440) ODD Friday
-* ~~April 29, [1pm UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20210429T130000&p1=1440) ODD Thursday
+* ~~November 26, [3pm UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20211126T150000&p1=1440) ODD Friday~~
+* ~~October 28, [2pm UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20211028T140000&p1=1440) ODD Thursday~~
+* ~~September 24, [1pm UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20210924T130000&p1=1440) ODD Friday~~
+* ~~July (to be announced: during MEC, 19-22 July), ODD Friday~~
+* ~~June 24, [1pm UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20210624T130000&p1=1440) ODD Thursday~~
+* ~~May 28, [1pm UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20210528T130000&p1=1440) ODD Friday~~
+* ~~April 29, [1pm UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20210429T130000&p1=1440) ODD Thursday~~
 * ~~March 26, [1pm UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20210326T130000&p1=1440) ODD Friday~~
 * ~~February 25, [1pm UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20210225T130000&p1=1440) ODD Thursday~~
 * ~~January 29, [1pm UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20210129T130000&p1=1440) ODD Friday~~
