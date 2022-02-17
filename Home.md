@@ -14,13 +14,13 @@ We aim to take notes of these meetings and publish them on this Wiki. We also pl
 The schedule for these developer workshops is the _last Friday of every odd month_, at 1pm UTC and _last Thursday of every even month_, at 1pm UTC. Calls are scheduled for:
 
 **2021**
-* November 26, [1pm UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20211126T130000&p1=1440) ODD Friday
-* October 28, [1pm UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20211028T130000&p1=1440) ODD Thursday
-* September 24, [1pm UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20210924T130000&p1=1440) ODD Friday
-* July (to be announced: during MEC, 19-22 July), ODD Friday
-* June 24, [1pm UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20210624T130000&p1=1440) ODD Thursday
-* May 28, [1pm UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20210528T130000&p1=1440) ODD Friday
-* April 29, [1pm UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20210429T130000&p1=1440) ODD Thursday
+* ~~November 26, [3pm UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20211126T150000&p1=1440) ODD Friday
+* ~~October 28, [2pm UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20211028T140000&p1=1440) ODD Thursday
+* ~~September 24, [1pm UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20210924T130000&p1=1440) ODD Friday
+* ~~July (to be announced: during MEC, 19-22 July), ODD Friday
+* ~~June 24, [1pm UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20210624T130000&p1=1440) ODD Thursday
+* ~~May 28, [1pm UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20210528T130000&p1=1440) ODD Friday
+* ~~April 29, [1pm UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20210429T130000&p1=1440) ODD Thursday
 * ~~March 26, [1pm UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20210326T130000&p1=1440) ODD Friday~~
 * ~~February 25, [1pm UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20210225T130000&p1=1440) ODD Thursday~~
 * ~~January 29, [1pm UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20210129T130000&p1=1440) ODD Friday~~
