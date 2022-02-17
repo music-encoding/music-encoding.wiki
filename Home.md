@@ -9,7 +9,7 @@ MEI ODD Fridays and ODD Thursdays are a bi-monthly video conference call with an
 
 If a proposal doesn't match these two criteria, it will be postponed by two months, and should be revised for the next ODD Friday developer meeting. 
 
-We aim to take notes of these meetings and publish them on this Wiki. We also plan to send out timely reminders in advance of these meetings. The intention is to increase both comprehensibility and transparency of the MEI development workflow, and make it more accessible and inviting to newcomers.
+We aim to organize, schedule and document these meetings with the helpf of a GitHub dashboard: https://github.com/orgs/music-encoding/projects/2. We also plan to send out timely reminders in advance of these meetings. The intention is to increase both comprehensibility and transparency of the MEI development workflow, and make it more accessible and inviting to newcomers.
 
 The schedule for these developer workshops is the _last Friday of every odd month_, at 3pm UTC and _last Thursday of every even month_, at 3pm UTC. Calls are scheduled for:
 
