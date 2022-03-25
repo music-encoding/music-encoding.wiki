@@ -52,10 +52,3 @@ The schedule for these developer workshops is the _last Friday of every odd mont
 
 **2019**
 * ~~November 29, 1pm UTC~~
-
-### MEI ODD Friday Protocols
-* [[2019-11-29 ODD Friday]]
-
-[[Projects]]
-
-[[Google Summer of Code Ideas]], 2017
