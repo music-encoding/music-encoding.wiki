@@ -20,7 +20,7 @@ The schedule for these developer workshops is the _last Friday of every odd mont
 * August: Summer break
 * July 29 [1pm UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20220729T130000&p1=1440), ODD Friday
 * June 24, [1pm UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20220624T130000&p1=1440) ODD Thursday
-* May (to be announced: during MEC, 19-22 May), ODD Friday
+* May 27 [1pm UTC], ODD Friday
 * April 28, [1pm UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20220428T130000&p1=1440) ODD Thursday
 * March 25, [2pm UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20220325T140000&p1=1440) ODD Friday
 * February 24, [2pm UTC](https://www.timeanddate.com/worldclock/converter.html?iso=20220224T140000&p1=1440) ODD Thursday
